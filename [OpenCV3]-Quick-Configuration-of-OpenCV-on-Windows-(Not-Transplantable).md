@@ -37,7 +37,7 @@ Explanation: **%OPENCV3_DIR%** is the system variable we set in the step 4, so t
 
 ****
 
-### Make reusable includes and dependencies templates in VS2017
+### Make Reusable Includes and Dependencies Templates in VS2017
 
 1. Open **Visual Studio 2017** and create a cpp empty project. In the project, create a cpp source file.
 
